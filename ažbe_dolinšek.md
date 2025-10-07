@@ -1,0 +1,1 @@
+Sem Ažbe Dolinšek, živim na Polzeli in obiskujem Fakulteto za elektrotehniko, računalništvo in informatiko v Mariboru, program IKT.
